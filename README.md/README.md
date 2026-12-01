@@ -53,13 +53,25 @@ Spring Data JPA and Hibernate are used for database interaction and object-relat
 5. Open the project in an IDE.
 6. Run the Spring Boot application using Maven.
 
+### Clone the Repository
+
 ```bash
 git clone https://github.com/Kowshik1723/E-Commerce-.git
 cd E-Commerce-
 ```
 
-```bash
+### Run the Application
+
+For Windows:
+
+```powershell
 .\mvnw.cmd spring-boot:run
+```
+
+For Linux / macOS:
+
+```bash
+./mvnw spring-boot:run
 ```
 
 ## 🎯 Project Goals
